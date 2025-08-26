@@ -1,0 +1,18 @@
+<div class="dropdown">
+  <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="true">
+    Your Info
+  </button>
+  <ul class="dropdown-menu">
+    <li><button class="dropdown-item" type="button">Your name</button></li>
+    <li><button class="dropdown-item" type="button">Your age</button></li>
+    <li><button class="dropdown-item" type="button">sex</button></li>
+  </ul>
+</div>
+
+<!-- Standard HTML dropdown -->
+<label for="info-select">Your Info:</label>
+<select id="info-select" name="info-select" class="form-select" style="width: 200px; margin-top: 10px;">
+  <option value="name">Your name</option>
+  <option value="age">Your age</option>
+  <option value="sex">Sex</option>
+</select>

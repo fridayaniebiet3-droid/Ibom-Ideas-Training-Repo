@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ibom Ideas Construction Limited, Uyo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      .hero {
+        background: url('C:\Users\My name\Desktop\My Ibom Ideas Lessons\imge folder\illuminated view.jpgauto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+        color: #fff;
+        padding: 100px 0;
+        text-shadow: 2px 2px 8px #000;
+      }
+      .navbar-brand img {
+        height: 40px;
+        margin-right: 10px;
+      }
+      .service-icon {
+        font-size: 2rem;
+        color: #0d6efd;
+      }
+      .team-img {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+      .testimonial-img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+      .portfolio-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .modal-header {
+        background: #0d6efd;
+        color: #fff;
+      }
+      .footer {
+        background: #222;
+        color: #fff;
+        padding: 30px 0;
+      }
+    </style>
+  </head>
+  <body> 
+    <!-- Book Site Visit -->
+    <section class="bg-light py-5" id="visit">
+      <div class="container">
+        <h2 class="text-center mb-4">Book a Site Visit</h2>
+        <form class="row g-3 justify-content-center">
+          <div class="col-md-4">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="col-md-4">
+            <input type="email" class="form-control" placeholder="Your Email" required>
+          </div>
+          <div class="col-md-4">
+            <input type="date" class="form-control" required>
+          </div>
+          <div class="col-md-8 text-center">
+            <button type="submit" class="btn btn-success btn-lg">Book Visit</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </body>
+  </html>
